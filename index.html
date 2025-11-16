@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тендеры - Главная</title>
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components/sidebar.css">
+    <link rel="stylesheet" href="css/components/tabs.css">
+    <link rel="stylesheet" href="css/components/card.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar" id="sidebar">
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <span class="nav-text">Главная</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-text">Уведомления</span>
+                    <span class="nav-indicator"></span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-text">Мои заявки</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-text">Данные компании</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <div class="tabs" role="tablist">
+                    <button class="tab active" role="tab" data-tab="all">Все</button>
+                    <button class="tab" role="tab" data-tab="accepting">Прием заявок</button>
+                    <button class="tab" role="tab" data-tab="active">Активные</button>
+                    <button class="tab" role="tab" data-tab="completed">Завершенные</button>
+                </div>
+                <button class="btn-favorites">
+                    Избранное
+                    <svg width="15" height="17" viewBox="0 0 15 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.5703 0.810547L12.6316 0.314318L12.6315 0.314308L12.5703 0.810547ZM14.5 3.0166H15V3.0166L14.5 3.0166ZM14.1494 16.3848L14.4157 16.808L14.4157 16.808L14.1494 16.3848ZM13.4258 16.4258L13.2095 16.8766L13.2095 16.8766L13.4258 16.4258ZM7.5 13.582L7.71633 13.1313C7.57958 13.0656 7.42042 13.0656 7.28367 13.1313L7.5 13.582ZM1.57422 16.4258L1.7905 16.8766L1.79055 16.8766L1.57422 16.4258ZM0.850586 16.3848L0.584298 16.808L0.584301 16.808L0.850586 16.3848ZM0.5 3.0166L0 3.0166V3.0166H0.5ZM2.42969 0.810547L2.36848 0.314308L2.36839 0.314318L2.42969 0.810547ZM7.5 0.5V1C9.19583 1 10.8678 1.10433 12.5091 1.30679L12.5703 0.810547L12.6315 0.314308C10.9497 0.106859 9.23687 0 7.5 0V0.5ZM12.5703 0.810547L12.509 1.30678C13.3719 1.41336 14 2.15544 14 3.0166L14.5 3.0166L15 3.0166C15 1.67227 14.0168 0.485418 12.6316 0.314318L12.5703 0.810547ZM14.5 3.0166H14V15.75H14.5H15V3.0166H14.5ZM14.5 15.75H14C14 15.8359 13.9559 15.9158 13.8831 15.9616L14.1494 16.3848L14.4157 16.808C14.7793 16.5792 15 16.1797 15 15.75H14.5ZM14.1494 16.3848L13.8831 15.9616C13.8109 16.007 13.72 16.0124 13.6421 15.975L13.4258 16.4258L13.2095 16.8766C13.5963 17.0621 14.0516 17.037 14.4157 16.808L14.1494 16.3848ZM13.4258 16.4258L13.6421 15.975L7.71633 13.1313L7.5 13.582L7.28367 14.0328L13.2095 16.8766L13.4258 16.4258ZM7.5 13.582L7.28367 13.1313L1.35789 15.975L1.57422 16.4258L1.79055 16.8766L7.71633 14.0328L7.5 13.582ZM1.57422 16.4258L1.35794 15.975C1.27995 16.0124 1.18909 16.007 1.11687 15.9616L0.850586 16.3848L0.584301 16.808C0.948368 17.037 1.40375 17.0621 1.7905 16.8766L1.57422 16.4258ZM0.850586 16.3848L1.11687 15.9616C1.04411 15.9158 1 15.8359 1 15.75H0.5H0C0 16.1797 0.220694 16.5792 0.584298 16.808L0.850586 16.3848ZM0.5 15.75H1V3.0166H0.5H0V15.75H0.5ZM0.5 3.0166L1 3.0166C1 2.15544 1.62807 1.41336 2.49098 1.30678L2.42969 0.810547L2.36839 0.314318C0.983167 0.485418 5.51343e-06 1.67226 0 3.0166L0.5 3.0166ZM2.42969 0.810547L2.4909 1.30679C4.1322 1.10433 5.80417 1 7.5 1V0.5V0C5.76313 0 4.05028 0.106859 2.36848 0.314308L2.42969 0.810547Z"/>
+                    </svg>
+                </button>
+            </header>
+
+            <div class="tender-list">
+                <article class="tender-card" data-status="accepting">
+                    <div class="card-main">
+                        <div class="card-header">
+                            <span class="status-badge status-accepting">Прием заявок</span>
+                            <button class="btn-bookmark" aria-label="Добавить в избранное">
+                                <svg width="15" height="17" viewBox="0 0 15 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12.5703 0.810547L12.6316 0.314318L12.6315 0.314308L12.5703 0.810547ZM14.5 3.0166H15V3.0166L14.5 3.0166ZM14.1494 16.3848L14.4157 16.808L14.4157 16.808L14.1494 16.3848ZM13.4258 16.4258L13.2095 16.8766L13.2095 16.8766L13.4258 16.4258ZM7.5 13.582L7.71633 13.1313C7.57958 13.0656 7.42042 13.0656 7.28367 13.1313L7.5 13.582ZM1.57422 16.4258L1.7905 16.8766L1.79055 16.8766L1.57422 16.4258ZM0.850586 16.3848L0.584298 16.808L0.584301 16.808L0.850586 16.3848ZM0.5 3.0166L0 3.0166V3.0166H0.5ZM2.42969 0.810547L2.36848 0.314308L2.36839 0.314318L2.42969 0.810547ZM7.5 0.5V1C9.19583 1 10.8678 1.10433 12.5091 1.30679L12.5703 0.810547L12.6315 0.314308C10.9497 0.106859 9.23687 0 7.5 0V0.5ZM12.5703 0.810547L12.509 1.30678C13.3719 1.41336 14 2.15544 14 3.0166L14.5 3.0166L15 3.0166C15 1.67227 14.0168 0.485418 12.6316 0.314318L12.5703 0.810547ZM14.5 3.0166H14V15.75H14.5H15V3.0166H14.5ZM14.5 15.75H14C14 15.8359 13.9559 15.9158 13.8831 15.9616L14.1494 16.3848L14.4157 16.808C14.7793 16.5792 15 16.1797 15 15.75H14.5ZM14.1494 16.3848L13.8831 15.9616C13.8109 16.007 13.72 16.0124 13.6421 15.975L13.4258 16.4258L13.2095 16.8766C13.5963 17.0621 14.0516 17.037 14.4157 16.808L14.1494 16.3848ZM13.4258 16.4258L13.6421 15.975L7.71633 13.1313L7.5 13.582L7.28367 14.0328L13.2095 16.8766L13.4258 16.4258ZM7.5 13.582L7.28367 13.1313L1.35789 15.975L1.57422 16.4258L1.79055 16.8766L7.71633 14.0328L7.5 13.582ZM1.57422 16.4258L1.35794 15.975C1.27995 16.0124 1.18909 16.007 1.11687 15.9616L0.850586 16.3848L0.584301 16.808C0.948368 17.037 1.40375 17.0621 1.7905 16.8766L1.57422 16.4258ZM0.850586 16.3848L1.11687 15.9616C1.04411 15.9158 1 15.8359 1 15.75H0.5H0C0 16.1797 0.220694 16.5792 0.584298 16.808L0.850586 16.3848ZM0.5 15.75H1V3.0166H0.5H0V15.75H0.5ZM0.5 3.0166L1 3.0166C1 2.15544 1.62807 1.41336 2.49098 1.30678L2.42969 0.810547L2.36839 0.314318C0.983167 0.485418 5.51343e-06 1.67226 0 3.0166L0.5 3.0166ZM2.42969 0.810547L2.4909 1.30679C4.1322 1.10433 5.80417 1 7.5 1V0.5V0C5.76313 0 4.05028 0.106859 2.36848 0.314308L2.42969 0.810547Z" fill="#1D4ED8"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <h2 class="card-title">Конкурс с ограниченным участием №5467548760575676983409</h2>
+
+                        <p class="card-description">
+                            Оказание услуг по обслуживанию и наладке систем оборудования. Оказание услуг по обследованию и наладке систем оборудования
+                        </p>
+
+                        <p class="card-subtitle">ГОСУДАРСТВЕННОЕ ПРЕДПРИЯТИЕ "ЧУВАШАВТОДОР"</p>
+
+                        <div class="card-actions">
+                            <button class="btn btn-primary">Подать заявку</button>
+                            <button class="btn btn-secondary">Перейти в тендер</button>
+                        </div>
+                    </div>
+
+                    <aside class="card-sidebar">
+                        <div class="info-group">
+                            <span class="info-label">Сумма контракта:</span>
+                            <span class="info-value">2 750 000,00 ₽</span>
+                        </div>
+                        <div class="info-group">
+                            <span class="info-label">Обеспечение заявки:</span>
+                            <span class="info-value">22 000,00 ₽</span>
+                        </div>
+                        <div class="info-group">
+                            <span class="info-label">Обеспечение контракта:</span>
+                            <span class="info-value">380 000,00 ₽</span>
+                        </div>
+                        <div class="info-group">
+                            <span class="info-label">Прием заявок до:</span>
+                            <span class="info-value">11.02.2025</span>
+                        </div>
+                    </aside>
+                </article>
+
+                <article class="tender-card" data-status="active">
+                    <div class="card-main">
+                        <div class="card-header">
+                            <span class="status-badge status-active">Активный</span>
+                            <button class="btn-bookmark active" aria-label="Убрать из избранного">
+                                <svg width="15" height="17" viewBox="0 0 15 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12.5703 0.810547L12.6316 0.314318L12.6315 0.314308L12.5703 0.810547ZM14.5 3.0166H15V3.0166L14.5 3.0166ZM14.1494 16.3848L14.4157 16.808L14.4157 16.808L14.1494 16.3848ZM13.4258 16.4258L13.2095 16.8766L13.2095 16.8766L13.4258 16.4258ZM7.5 13.582L7.71633 13.1313C7.57958 13.0656 7.42042 13.0656 7.28367 13.1313L7.5 13.582ZM1.57422 16.4258L1.7905 16.8766L1.79055 16.8766L1.57422 16.4258ZM0.850586 16.3848L0.584298 16.808L0.584301 16.808L0.850586 16.3848ZM0.5 3.0166L0 3.0166V3.0166H0.5ZM2.42969 0.810547L2.36848 0.314308L2.36839 0.314318L2.42969 0.810547ZM7.5 0.5V1C9.19583 1 10.8678 1.10433 12.5091 1.30679L12.5703 0.810547L12.6315 0.314308C10.9497 0.106859 9.23687 0 7.5 0V0.5ZM12.5703 0.810547L12.509 1.30678C13.3719 1.41336 14 2.15544 14 3.0166L14.5 3.0166L15 3.0166C15 1.67227 14.0168 0.485418 12.6316 0.314318L12.5703 0.810547ZM14.5 3.0166H14V15.75H14.5H15V3.0166H14.5ZM14.5 15.75H14C14 15.8359 13.9559 15.9158 13.8831 15.9616L14.1494 16.3848L14.4157 16.808C14.7793 16.5792 15 16.1797 15 15.75H14.5ZM14.1494 16.3848L13.8831 15.9616C13.8109 16.007 13.72 16.0124 13.6421 15.975L13.4258 16.4258L13.2095 16.8766C13.5963 17.0621 14.0516 17.037 14.4157 16.808L14.1494 16.3848ZM13.4258 16.4258L13.6421 15.975L7.71633 13.1313L7.5 13.582L7.28367 14.0328L13.2095 16.8766L13.4258 16.4258ZM7.5 13.582L7.28367 13.1313L1.35789 15.975L1.57422 16.4258L1.79055 16.8766L7.71633 14.0328L7.5 13.582ZM1.57422 16.4258L1.35794 15.975C1.27995 16.0124 1.18909 16.007 1.11687 15.9616L0.850586 16.3848L0.584301 16.808C0.948368 17.037 1.40375 17.0621 1.7905 16.8766L1.57422 16.4258ZM0.850586 16.3848L1.11687 15.9616C1.04411 15.9158 1 15.8359 1 15.75H0.5H0C0 16.1797 0.220694 16.5792 0.584298 16.808L0.850586 16.3848ZM0.5 15.75H1V3.0166H0.5H0V15.75H0.5ZM0.5 3.0166L1 3.0166C1 2.15544 1.62807 1.41336 2.49098 1.30678L2.42969 0.810547L2.36839 0.314318C0.983167 0.485418 5.51343e-06 1.67226 0 3.0166L0.5 3.0166ZM2.42969 0.810547L2.4909 1.30679C4.1322 1.10433 5.80417 1 7.5 1V0.5V0C5.76313 0 4.05028 0.106859 2.36848 0.314308L2.42969 0.810547Z"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <h2 class="card-title">Конкурс с ограниченным участием №5467548760575676983409</h2>
+
+                        <p class="card-description">
+                            Оказание услуг по обслуживанию и наладке систем оборудования. Оказание услуг по обследованию и наладке систем оборудования
+                        </p>
+
+                        <p class="card-subtitle">ГОСУДАРСТВЕННОЕ ПРЕДПРИЯТИЕ "ЧУВАШАВТОДОР"</p>
+
+                        <div class="card-actions">
+                            <button class="btn btn-secondary">Перейти в тендер</button>
+                        </div>
+                    </div>
+
+                    <aside class="card-sidebar">
+                        <div class="info-group">
+                            <span class="info-label">Сумма контракта:</span>
+                            <span class="info-value">2 750 000,00 ₽</span>
+                        </div>
+                        <div class="info-group">
+                            <span class="info-label">Обеспечение заявки:</span>
+                            <span class="info-value">22 000,00 ₽</span>
+                        </div>
+                        <div class="info-group">
+                            <span class="info-label">Обеспечение контракта:</span>
+                            <span class="info-value">380 000,00 ₽</span>
+                        </div>
+                        <div class="info-group">
+                            <span class="info-label">Прием заявок до:</span>
+                            <span class="info-value">11.02.2025</span>
+                        </div>
+                    </aside>
+                </article>
+
+                <article class="tender-card" data-status="completed">
+                    <div class="card-main">
+                        <div class="card-header">
+                            <span class="status-badge status-completed">Завершенный</span>
+                            <button class="btn-bookmark" aria-label="Добавить в избранное">
+                                <svg width="15" height="17" viewBox="0 0 15 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12.5703 0.810547L12.6316 0.314318L12.6315 0.314308L12.5703 0.810547ZM14.5 3.0166H15V3.0166L14.5 3.0166ZM14.1494 16.3848L14.4157 16.808L14.4157 16.808L14.1494 16.3848ZM13.4258 16.4258L13.2095 16.8766L13.2095 16.8766L13.4258 16.4258ZM7.5 13.582L7.71633 13.1313C7.57958 13.0656 7.42042 13.0656 7.28367 13.1313L7.5 13.582ZM1.57422 16.4258L1.7905 16.8766L1.79055 16.8766L1.57422 16.4258ZM0.850586 16.3848L0.584298 16.808L0.584301 16.808L0.850586 16.3848ZM0.5 3.0166L0 3.0166V3.0166H0.5ZM2.42969 0.810547L2.36848 0.314308L2.36839 0.314318L2.42969 0.810547ZM7.5 0.5V1C9.19583 1 10.8678 1.10433 12.5091 1.30679L12.5703 0.810547L12.6315 0.314308C10.9497 0.106859 9.23687 0 7.5 0V0.5ZM12.5703 0.810547L12.509 1.30678C13.3719 1.41336 14 2.15544 14 3.0166L14.5 3.0166L15 3.0166C15 1.67227 14.0168 0.485418 12.6316 0.314318L12.5703 0.810547ZM14.5 3.0166H14V15.75H14.5H15V3.0166H14.5ZM14.5 15.75H14C14 15.8359 13.9559 15.9158 13.8831 15.9616L14.1494 16.3848L14.4157 16.808C14.7793 16.5792 15 16.1797 15 15.75H14.5ZM14.1494 16.3848L13.8831 15.9616C13.8109 16.007 13.72 16.0124 13.6421 15.975L13.4258 16.4258L13.2095 16.8766C13.5963 17.0621 14.0516 17.037 14.4157 16.808L14.1494 16.3848ZM13.4258 16.4258L13.6421 15.975L7.71633 13.1313L7.5 13.582L7.28367 14.0328L13.2095 16.8766L13.4258 16.4258ZM7.5 13.582L7.28367 13.1313L1.35789 15.975L1.57422 16.4258L1.79055 16.8766L7.71633 14.0328L7.5 13.582ZM1.57422 16.4258L1.35794 15.975C1.27995 16.0124 1.18909 16.007 1.11687 15.9616L0.850586 16.3848L0.584301 16.808C0.948368 17.037 1.40375 17.0621 1.7905 16.8766L1.57422 16.4258ZM0.850586 16.3848L1.11687 15.9616C1.04411 15.9158 1 15.8359 1 15.75H0.5H0C0 16.1797 0.220694 16.5792 0.584298 16.808L0.850586 16.3848ZM0.5 15.75H1V3.0166H0.5H0V15.75H0.5ZM0.5 3.0166L1 3.0166C1 2.15544 1.62807 1.41336 2.49098 1.30678L2.42969 0.810547L2.36839 0.314318C0.983167 0.485418 5.51343e-06 1.67226 0 3.0166L0.5 3.0166ZM2.42969 0.810547L2.4909 1.30679C4.1322 1.10433 5.80417 1 7.5 1V0.5V0C5.76313 0 4.05028 0.106859 2.36848 0.314308L2.42969 0.810547Z" fill="#1D4ED8"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <h2 class="card-title">Конкурс с ограниченным участием №5467548760575676983409</h2>
+
+                        <p class="card-description">
+                            Оказание услуг по обслуживанию и наладке систем оборудования. Оказание услуг по обследованию и наладке систем оборудования
+                        </p>
+
+                        <p class="card-subtitle">ГОСУДАРСТВЕННОЕ ПРЕДПРИЯТИЕ "ЧУВАШАВТОДОР"</p>
+
+                        <div class="card-actions">
+                            <button class="btn btn-secondary">Перейти в тендер</button>
+                        </div>
+                    </div>
+
+                    <aside class="card-sidebar">
+                        <div class="info-group">
+                            <span class="info-label">Сумма контракта:</span>
+                            <span class="info-value">2 750 000,00 ₽</span>
+                        </div>
+                        <div class="info-group">
+                            <span class="info-label">Обеспечение заявки:</span>
+                            <span class="info-value">22 000,00 ₽</span>
+                        </div>
+                        <div class="info-group">
+                            <span class="info-label">Обеспечение контракта:</span>
+                            <span class="info-value">380 000,00 ₽</span>
+                        </div>
+                        <div class="info-group">
+                            <span class="info-label">Прием заявок до:</span>
+                            <span class="info-value">11.02.2025</span>
+                        </div>
+                    </aside>
+                </article>
+
+                <article class="tender-card skeleton-card">
+                    <div class="card-main">
+                        <div class="skeleton-header">
+                            <div class="skeleton-badge"></div>
+                            <div class="skeleton-icon"></div>
+                        </div>
+
+                        <div class="skeleton-line skeleton-line-title"></div>
+                        <div class="skeleton-line skeleton-line-lg"></div>
+                        <div class="skeleton-line skeleton-line-lg"></div>
+                        <div class="skeleton-line skeleton-line-sm"></div>
+                    </div>
+
+                    <aside class="card-sidebar">
+                        <div class="skeleton-info-group">
+                            <div class="skeleton-line skeleton-line-xs"></div>
+                            <div class="skeleton-line skeleton-line-md"></div>
+                        </div>
+                        <div class="skeleton-info-group">
+                            <div class="skeleton-line skeleton-line-xs"></div>
+                            <div class="skeleton-line skeleton-line-md"></div>
+                        </div>
+                        <div class="skeleton-info-group">
+                            <div class="skeleton-line skeleton-line-xs"></div>
+                            <div class="skeleton-line skeleton-line-md"></div>
+                        </div>
+                        <div class="skeleton-info-group">
+                            <div class="skeleton-line skeleton-line-xs"></div>
+                            <div class="skeleton-line skeleton-line-md"></div>
+                        </div>
+                    </aside>
+                </article>
+            </div>
+        </main>
+
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <script src="js/components/tabs.js"></script>
+    <script src="js/components/bookmark.js"></script>
+    <script src="js/components/sidebar.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
